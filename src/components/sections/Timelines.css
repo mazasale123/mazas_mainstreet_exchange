@@ -1,0 +1,114 @@
+.tl__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+}
+
+.tl__track {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.6rem, 3vw, 2.6rem);
+  box-shadow: var(--shadow-sm);
+}
+
+.tl__project {
+  font-size: var(--step-2);
+  margin-bottom: 1.8rem;
+}
+
+.tl__line-wrap {
+  position: relative;
+  padding-left: 2.4rem;
+}
+
+/* base + fill track sit behind the nodes (nodes are at left:0 of items) */
+.tl__line,
+.tl__line-fill {
+  position: absolute;
+  left: calc(0.85rem - 1px);
+  top: 0.6rem;
+  bottom: 0.6rem;
+  width: 2px;
+  border-radius: 2px;
+}
+
+.tl__line {
+  background: var(--line-2);
+}
+
+.tl__line-fill {
+  background: linear-gradient(var(--orange), var(--teal));
+  transform-origin: top;
+}
+
+.tl__items {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.tl__item {
+  position: relative;
+  display: flex;
+  gap: 1rem;
+}
+
+.tl__node {
+  position: absolute;
+  left: -2.4rem;
+  top: 0;
+  display: grid;
+  place-items: center;
+  width: 1.7rem;
+  height: 1.7rem;
+  border-radius: 50%;
+  background: var(--paper);
+  border: 2px solid var(--line-2);
+  color: #fff;
+  transition: all 0.4s var(--ease-spring);
+}
+
+.tl__item.is-done .tl__node {
+  background: var(--orange);
+  border-color: var(--orange);
+  box-shadow: 0 0 0 5px rgba(244, 124, 42, 0.12);
+}
+
+.tl__content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding-top: 0.05rem;
+}
+
+.tl__label {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--step-0);
+  color: var(--ink);
+}
+
+.tl__when {
+  font-size: var(--step--1);
+  color: var(--ink-3);
+}
+
+.tl__item.is-done .tl__when {
+  color: var(--teal-deep);
+  font-weight: 600;
+}
+
+.tl__note {
+  margin-top: 2rem;
+  font-size: var(--step--1);
+  color: var(--ink-3);
+  font-style: italic;
+}
+
+@media (max-width: 820px) {
+  .tl__grid {
+    grid-template-columns: 1fr;
+  }
+}

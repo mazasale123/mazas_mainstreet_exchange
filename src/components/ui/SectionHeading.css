@@ -1,0 +1,41 @@
+.sh {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 46ch;
+}
+
+.sh--center {
+  align-items: center;
+  text-align: center;
+  margin-inline: auto;
+}
+
+.sh__eyebrow {
+  margin-bottom: 0.25rem;
+}
+
+.sh__title {
+  font-size: var(--step-3);
+  font-weight: 700;
+}
+
+.sh__lede {
+  font-size: var(--step-1);
+  line-height: 1.45;
+  color: var(--ink-3);
+  font-weight: 400;
+  max-width: 52ch;
+}
+
+.sh--center .sh__lede {
+  margin-inline: auto;
+}
+
+.sh--light .sh__title {
+  color: #fff;
+}
+
+.sh--light .sh__lede {
+  color: #b3a896;
+}

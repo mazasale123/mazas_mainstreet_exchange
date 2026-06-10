@@ -1,0 +1,88 @@
+.amen {
+  padding-block: clamp(3rem, 6vw, 5rem);
+}
+
+.amen__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(0.75rem, 1.4vw, 1.1rem);
+}
+
+.amen__card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  padding: 1.6rem 1.4rem;
+  min-height: 150px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: transform 0.45s var(--ease-out), box-shadow 0.45s,
+    border-color 0.45s;
+}
+
+.amen__card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--orange-soft);
+}
+
+.amen__icon {
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  color: var(--orange);
+  background: var(--orange-soft);
+  transition: transform 0.5s var(--ease-spring), background 0.4s, color 0.4s;
+}
+
+.amen__card:hover .amen__icon {
+  transform: rotate(-8deg) scale(1.06);
+  background: var(--orange);
+  color: #fff;
+}
+
+.amen__title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.02rem;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin-top: auto;
+}
+
+/* decorative corner accent that grows on hover */
+.amen__corner {
+  position: absolute;
+  top: -30px;
+  right: -30px;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: var(--teal-soft);
+  opacity: 0;
+  transform: scale(0.4);
+  transition: opacity 0.5s, transform 0.6s var(--ease-spring);
+}
+
+.amen__card:hover .amen__corner {
+  opacity: 0.6;
+  transform: scale(1);
+}
+
+@media (max-width: 900px) {
+  .amen__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 460px) {
+  .amen__grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,117 @@
+.footer {
+  position: relative;
+  z-index: 1;
+  background: var(--ink);
+  color: #b3a896;
+  overflow: hidden;
+  padding-block: clamp(3.5rem, 7vw, 6rem) 2.5rem;
+}
+
+.footer__glow {
+  position: absolute;
+  top: -40%;
+  left: 50%;
+  width: 80vw;
+  height: 80vw;
+  max-width: 1100px;
+  max-height: 1100px;
+  transform: translateX(-50%);
+  background: radial-gradient(
+    circle,
+    rgba(244, 124, 42, 0.16),
+    transparent 60%
+  );
+  pointer-events: none;
+}
+
+.footer__inner {
+  position: relative;
+}
+
+.footer__statement {
+  font-family: var(--font-serif);
+  font-size: var(--step-2);
+  line-height: 1.35;
+  color: #f3ece0;
+  max-width: 22ch;
+  font-weight: 400;
+}
+
+.footer__grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-top: clamp(2.5rem, 6vw, 4.5rem);
+  padding-top: 2.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer__brand {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.footer__mark {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--orange);
+  color: #fff;
+  font-family: var(--font-display);
+  font-weight: 800;
+}
+
+.footer__brand strong {
+  display: block;
+  color: #fff;
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+}
+
+.footer__brand span {
+  font-size: var(--step--1);
+}
+
+.footer__socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.footer__social {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  padding: 0.55em 1.05em;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 100px;
+  color: #d9cfc0;
+  transition: all 0.35s var(--ease-out);
+}
+
+.footer__social:hover {
+  color: var(--ink);
+  background: var(--orange);
+  border-color: var(--orange);
+  transform: translateY(-2px);
+}
+
+.footer__base {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 2.5rem;
+  font-size: 0.8rem;
+  color: #7d7468;
+}
+
+.footer__fine {
+  opacity: 0.8;
+}

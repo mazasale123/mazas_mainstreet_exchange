@@ -1,0 +1,62 @@
+/* =============================================================
+   DESIGN TOKENS — Main Street Exchange
+   Brand palette & type scale carried over from mazasdevelopment.com/mse
+   ============================================================= */
+
+:root {
+  /* --- Brand color (preserved from original site) --- */
+  --orange: #f47c2a; /* primary brand accent */
+  --orange-deep: #d95f1f; /* pressed / darker */
+  --orange-soft: #fbe3cf; /* tints, washes */
+  --teal: #35aaa4; /* secondary accent */
+  --teal-deep: #277f7a;
+  --teal-soft: #d6ece9;
+
+  /* --- Neutrals --- */
+  --cream: #fffbf4; /* page background */
+  --cream-2: #fef4e7; /* alternating section wash */
+  --paper: #ffffff; /* cards / surfaces */
+  --ink: #14110d; /* near-black headings */
+  --ink-2: #3d3730; /* body text */
+  --ink-3: #847b6f; /* muted / captions */
+  --line: #ece4d6; /* hairline borders */
+  --line-2: #e0d6c4;
+
+  /* --- Semantic --- */
+  --bg: var(--cream);
+  --fg: var(--ink-2);
+  --accent: var(--orange);
+
+  /* --- Typography --- */
+  --font-display: "Oxanium", "Segoe UI", sans-serif; /* headings */
+  --font-body: "Nunito Sans", system-ui, sans-serif; /* body */
+  --font-serif: "Roboto Slab", Georgia, serif; /* editorial accents */
+  --font-hero: "Fraunces", "Roboto Slab", Georgia, serif; /* main title */
+
+  /* fluid type scale */
+  --step--1: clamp(0.83rem, 0.78rem + 0.22vw, 0.95rem);
+  --step-0: clamp(1rem, 0.94rem + 0.3vw, 1.18rem);
+  --step-1: clamp(1.25rem, 1.13rem + 0.6vw, 1.6rem);
+  --step-2: clamp(1.6rem, 1.38rem + 1.1vw, 2.4rem);
+  --step-3: clamp(2.1rem, 1.7rem + 2vw, 3.4rem);
+  --step-4: clamp(2.8rem, 2.1rem + 3.4vw, 5rem);
+  --step-5: clamp(3.4rem, 2.3rem + 5.4vw, 7rem);
+
+  /* --- Spacing / layout --- */
+  --maxw: 1180px;
+  --gutter: clamp(1.25rem, 5vw, 4rem);
+  --radius: 18px;
+  --radius-lg: 28px;
+  --radius-sm: 10px;
+
+  /* --- Elevation --- */
+  --shadow-sm: 0 1px 2px rgba(20, 17, 13, 0.04),
+    0 4px 14px rgba(20, 17, 13, 0.05);
+  --shadow-md: 0 10px 30px -12px rgba(20, 17, 13, 0.18);
+  --shadow-lg: 0 30px 60px -22px rgba(20, 17, 13, 0.28);
+  --shadow-orange: 0 18px 40px -18px rgba(244, 124, 42, 0.55);
+
+  /* --- Motion --- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
